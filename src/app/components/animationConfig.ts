@@ -1,0 +1,2 @@
+// animationConfig.ts
+export const ANIMATION_DURATION = 0.6;
